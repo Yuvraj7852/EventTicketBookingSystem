@@ -1,6 +1,14 @@
 
 # EventEase – Event Ticket Booking System
 
+## Live Deployment
+
+- Frontend: https://event-ease-yuvraj.vercel.app
+- Backend: https://eventease-1-ssg4.onrender.com
+- GitHub: https://github.com/Yuvraj7852/EventEase
+
+These links refer to the existing EventEase deployment.
+
 ## Project Overview
 
 EventEase is an Event Ticket Booking System that allows users to explore events, book tickets, select payment methods, and manage their bookings.
