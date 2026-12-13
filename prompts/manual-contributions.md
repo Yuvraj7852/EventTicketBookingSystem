@@ -1,5 +1,13 @@
 # Manual Contributions and Project Ownership
 
+## Live Deployment
+
+- **Frontend Application:** https://event-ease-yuvraj.vercel.app
+- **Backend API:** https://eventease-1-ssg4.onrender.com
+- **GitHub Repository:** https://github.com/Yuvraj7852/EventEase
+
+The frontend is deployed on Vercel, and the backend application is deployed on Render.
+
 ## 1. Original Idea
 
 The original idea and concept of this Event Ticket Booking System are mine. I planned the main features, user roles, booking workflow, payment options, and business rules.
