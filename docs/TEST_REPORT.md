@@ -56,3 +56,17 @@ Backend on MySQL 8.4.11 plus the React app, driven by an automated browser:
 - Automated frontend tests (only the manual browser check above).
 - Admin screens for edit, delete, capacity and stats in the browser (covered by API tests only).
 - Windows or macOS.
+
+
+
+
+## Additional Frontend Automated Tests
+
+Frontend automated tests were subsequently added using Vitest and React Testing Library.
+
+- StatusBadge: 8 tests passed.
+- ConfirmModal: 9 tests passed.
+- Total: 17 tests passed.
+- Frontend production build: Successful.
+
+These results are from the subsequent frontend test run.
