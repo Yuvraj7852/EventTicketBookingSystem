@@ -1,38 +1,96 @@
-# Manual Contributions and Project Ownership
+# Manual Contributions and AI-Assisted Development
 
-## Live Deployment
+## 1. Original Project Idea
 
-- **Frontend Application:** https://event-ease-yuvraj.vercel.app
-- **Backend API:** https://eventease-1-ssg4.onrender.com
-- **GitHub Repository:** https://github.com/Yuvraj7852/EventEase
+The original idea of the Event Ticket Booking System is mine.
 
-The frontend is deployed on Vercel, and the backend application is deployed on Render.
+I planned this project to provide an online platform for discovering events, booking tickets, managing payments, and verifying tickets at event venues.
 
-## 1. Original Idea
+I identified the main user roles and planned their responsibilities.
 
-The original idea and concept of this Event Ticket Booking System are mine. I planned the main features, user roles, booking workflow, payment options, and business rules.
+## 2. My Project Planning and Business Logic
 
-## 2. My Manual Contributions
+I defined the following requirements:
 
-I contributed to:
-- Defining project requirements and features.
-- Planning the Admin, Staff, and User roles.
-- Designing the event booking workflow.
-- Deciding the payment options: Cash and QR-based payment.
-- Defining booking and cancellation rules.
-- Understanding and reviewing application logic.
-- Testing application functionality and identifying issues.
+- Admin manages events, users, staff, bookings, and payments.
+- Staff handles assigned events and ticket verification.
+- Users can register, log in, search events, and book tickets.
+- Users can select Cash or QR payment.
+- Users can view booking history and cancel eligible bookings.
+- The system manages ticket availability and booking status.
+- QR tickets are used for event entry verification.
 
-## 3. AI-Assisted Contributions
+## 3. Manual Contributions
 
-AI tools such as ChatGPT and Claude were used for assistance with selected coding tasks, debugging, explanations, test-case suggestions, and documentation.
+The following activities represent my manual contributions where applicable:
 
-AI assistance is documented in the corresponding conversation history files.
+- Planning application features and workflows.
+- Defining business requirements.
+- Understanding Java and Spring Boot implementation.
+- Reviewing backend and frontend code.
+- Writing or modifying code manually.
+- Creating and executing manual test cases.
+- Identifying bugs and debugging application errors.
+- Verifying application functionality.
 
-## 4. Testing Contributions
+Only activities actually performed manually should be claimed as completed contributions.
 
-Tests were written and reviewed using both manual effort and AI assistance. Test cases cover successful operations, invalid inputs, authorization, booking restrictions, payment handling, and error scenarios.
+## 4. AI-Assisted Contributions
 
-## 5. Responsibility
+AI tools such as ChatGPT and Claude may assist with:
 
-I am responsible for understanding the project functionality, reviewing the code, testing the application, and explaining the implementation.
+- Understanding technical concepts.
+- Generating code suggestions.
+- Debugging errors.
+- Reviewing implementation approaches.
+- Suggesting test cases.
+- Improving documentation.
+- Explaining database and application logic.
+
+AI-generated suggestions are reviewed and tested before being accepted into the project.
+
+## 5. Testing Contributions
+
+Testing involves both manual work and AI assistance.
+
+### Manual Testing
+
+Manual testing includes checking application workflows, entering valid and invalid inputs, verifying user permissions, and checking booking and payment status.
+
+### AI-Assisted Testing
+
+AI tools may help suggest test scenarios, identify edge cases, and explain automated test implementation.
+
+Test cases must be reviewed and executed before being reported as successful.
+
+## 6. Code Ownership and Responsibility
+
+I am responsible for understanding the project's requirements, reviewing the implementation, verifying application behavior, and explaining the business logic.
+
+AI assistance does not replace my responsibility for the submitted code.
+
+## 7. Technology Stack
+
+- Java
+- Spring Boot
+- Spring Security
+- JWT
+- Spring Data JPA
+- MySQL
+- React.js
+- Tailwind CSS
+- Maven
+
+## 8. Deployment References
+
+- Frontend: https://event-ease-yuvraj.vercel.app
+- Backend: https://eventease-1-ssg4.onrender.com
+- GitHub: https://github.com/Yuvraj7852/EventEase
+
+These links refer to the existing EventEase deployment.
+
+## 9. Transparency
+
+This document distinguishes original project planning, actual manual contributions, and AI-assisted development.
+
+The complete AI conversation history is maintained separately in the prompts folder.
