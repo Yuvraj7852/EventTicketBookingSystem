@@ -1,3 +1,4 @@
+
 # EventEase – Event Ticket Booking System
 
 ## Project Overview
@@ -137,3 +138,52 @@ Add actual application screenshots in the `screenshots/` directory.
 - Email and SMS notifications.
 - Advanced analytics.
 - Improved ticket scanning and reporting.
+=======
+
+## Testing Results
+
+### Frontend
+- Test framework: Vitest
+- React Testing Library
+- StatusBadge: 8 tests passed
+- ConfirmModal: 9 tests passed
+- Total: 17 tests passed
+- Production build: Successful
+
+### Backend
+- Framework: Spring Boot / JUnit
+- Test report date: 13 December 2026
+- Test suites: 15
+- Tests: 101 passed
+- Failures: 0
+- Errors: 0
+- Skipped: 0
+
+Note: Backend results are from existing Surefire reports, not a fresh test run after the latest changes.
+## Future Improvements
+
+- Automated payment gateway integration.
+- Email and SMS notifications.
+- Advanced analytics.
+- Improved ticket scanning and reporting.
+
+## Testing Results
+
+### Frontend
+- Test framework: Vitest
+- React Testing Library
+- StatusBadge: 8 tests passed
+- ConfirmModal: 9 tests passed
+- Total: 17 tests passed
+- Production build: Successful
+
+### Backend
+- Framework: Spring Boot / JUnit
+- Test report date: 13 December 2026
+- Test suites: 15
+- Tests: 101 passed
+- Failures: 0
+- Errors: 0
+- Skipped: 0
+
+Note: Backend results are from existing Surefire reports, not a fresh test run after the latest changes.
